@@ -3,20 +3,20 @@
   "symbol": "WIPRO",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-05",
+  "date": "2026-12-17",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 7,
-  "price": 198.42,
-  "level": 197.65,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 12,
+  "price": 189.03,
+  "level": 188.97,
   "interval": "5m",
   "opening_range": {
-    "high": 197.65,
-    "low": 195.83,
+    "high": 188.97,
+    "low": 183.98,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-05T04:31:52Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-17T09:12:49Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

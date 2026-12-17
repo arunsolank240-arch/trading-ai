@@ -1,4 +1,33 @@
-**Shaam Ka Review: 2026-11-13**
+🚨 *LIVE INTRADAY SETUP: NTPC (BUY — NSE MIS)*
+🕒 *Kab (Trigger Time):* *09:35 AM IST* (10:35–09:35 AM ki 5m candle close par | Delay: 240m)
+📍 *Kaha (Signal vs Realistic Fill):* Signal *₹318.00* (+0.05% > OR High ₹317.85) | Realistic Fill: *₹318.45*
+📐 *Konsa Setup:* *15-Min Opening Range Breakout (ORB — 3/3 Range Bars Verified)*
 
-**1. SUBAH KA SCAN AUR NEWS KYA BOLTA THA**
-Aaj, 2026-11-13
+🧠 *TRADE KYU AUR KAISE BANA? (SCRIPT JSON EXPLANATION):*
+• *1. Opening Range (9:15–9:30 AM):* Pehle 15 minute ke teeno 5m bars mein NTPC ne *₹316.30 (Low)* se *₹317.85 (High)* ka range banaya.
+• *2. Breakout Confirmation (09:35 AM IST):* `10:35–09:35 AM` wali 5-minute candle ne range high `₹317.85` ke upar *₹318.00* par close diya.
+• *3. Stop & Target Selection (`size.py` + `check.py` PASS):* Stop-Loss *opening-range low (₹316.30)* aur Target *3R (three times the risk) (₹324.90, 3.00R)* chuna gaya kyunki charges katne ke baad net reward:risk *2.46* hai.
+
+📢 *ANNOUNCEMENTS & AAJ KE EVENTS (`news.py` JSON):*
+• *Important Announcements:* data nahi
+• *Aaj Ke Events (Results / Board Meetings):* data nahi
+
+🎯 *EXACT ORDER LEVELS (`exit.py` & `size.py`):*
+• *Buy Entry Fill:* *₹318.45*
+• *Stop-Loss (opening-range low):* *₹316.30* (-₹2.15/sh)
+• *+1R Cost-Trail Trigger:* *₹320.60* (SL moves to ₹318.45; gap/slippage risk remains)
+• *Target (3R (three times the risk) / 3.00R):* *₹324.90* (+₹6.45/sh)
+
+🎲 *TIME MACHINE ODDS (10,000 Replays — `timemachine.py`):*
+• *Monte Carlo Win Probability:* *44.0% Target Hit* vs *56.0% Stop Hit* (Leans toward the target)
+• *Last 29 Sessions Backtest:* 25 Triggered -> *10 Wins / 15 Losses* (Avg *+0.20R*)
+
+💰 *RISK BUDGET (`config.json` Budget ₹10,000 & `size.py`):*
+• *Quantity:* *31 Shares* (bound by position cap)  |  *Position Cost:* *₹9,871.95* (allow_margin: False)
+• *Exact NSE Charges (`size.py`):* ₹10.43 at SL  |  ₹10.60 at Target (Breakeven move: ₹0.34/sh)
+• *All-In Loss if SL Hits:* *-₹77.08* (₹66.65 price risk + ₹10.43 charges; within ₹200 limit ✅)
+• *Net Profit at Target:* *+₹189.35* (Gross ₹199.95 - ₹10.60 charges | *After-Charges R:R = 2.46*)
+
+🚫 *AAJ KYA NAHI KARNA & REALISTIC RISK WARNING:*
+• Stop-Loss (`₹316.30`) ya Cost-Trail SL (`₹318.45`) ek order hai, pakka wada nahi — fast market ya gap-down me SL ke niche fill ho sakta hai aur slippage + charges ka loss ho sakta hai.
+• `14:45 IST` ke baad nayi entry nahi lena aur `15:15 IST` tak position close karni hai.

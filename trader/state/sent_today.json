@@ -1,6 +1,32 @@
 {
-  "date": "2026-11-06",
-  "symbols": [],
-  "morning_ping": false,
-  "premarket_done": true
+  "date": "2026-12-17",
+  "symbols": [
+    "ASIANPAINT",
+    "AXISBANK",
+    "BAJFINANCE",
+    "BANKBARODA",
+    "BHARTIARTL",
+    "BPCL",
+    "CIPLA",
+    "HDFCBANK",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "IOC",
+    "IRFC",
+    "ITC",
+    "KOTAKBANK",
+    "NTPC",
+    "PNB",
+    "POWERGRID",
+    "SBIN",
+    "SUNPHARMA",
+    "TATACONSUM",
+    "TATAPOWER",
+    "TCS",
+    "TECHM",
+    "WIPRO"
+  ],
+  "morning_ping": true,
+  "premarket_done": false
 }

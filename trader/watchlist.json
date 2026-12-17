@@ -1,10 +1,10 @@
 {
   "created_by": "india-scanner",
-  "created_at": "2026-11-05T04:31:19Z",
+  "created_at": "2026-12-17T09:12:10Z",
   "mode": "orb",
-  "as_of": "2026-11-05 10:01 IST",
+  "as_of": "2026-12-17 14:42 IST",
   "universe": 45,
-  "scanned": 43,
+  "scanned": 44,
   "failed": 1,
   "unconfirmed": 0,
   "source": "yahoo",
@@ -17,225 +17,368 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "TATACONSUM",
+      "symbol": "COALINDIA",
       "setups": [
         "orb"
       ],
-      "price": 1074.0,
+      "price": 385.4,
       "at": "9:35 AM",
       "bar_start": "09:30",
       "bar_index": 3,
-      "or_high": 1073.2,
-      "or_low": 1066.7,
-      "pct_over": 0.07
+      "or_high": 385.35,
+      "or_low": 381.85,
+      "pct_over": 0.01
     },
     {
-      "symbol": "TECHM",
+      "symbol": "BANKBARODA",
       "setups": [
         "orb"
       ],
-      "price": 1822.0,
-      "at": "9:35 AM",
-      "bar_start": "09:30",
-      "bar_index": 3,
-      "or_high": 1820.7,
-      "or_low": 1807.9,
-      "pct_over": 0.07
-    },
-    {
-      "symbol": "INFY",
-      "setups": [
-        "orb"
-      ],
-      "price": 1160.5,
+      "price": 289.85,
       "at": "9:40 AM",
       "bar_start": "09:35",
       "bar_index": 4,
-      "or_high": 1154.7,
-      "or_low": 1144.9,
-      "pct_over": 0.5
+      "or_high": 288.3,
+      "or_low": 285.6,
+      "pct_over": 0.54
     },
     {
-      "symbol": "RECLTD",
+      "symbol": "BHEL",
       "setups": [
         "orb"
       ],
-      "price": 294.1,
+      "price": 457.05,
       "at": "9:40 AM",
       "bar_start": "09:35",
       "bar_index": 4,
-      "or_high": 293.25,
-      "or_low": 290.1,
-      "pct_over": 0.29
+      "or_high": 454.35,
+      "or_low": 448.0,
+      "pct_over": 0.59
     },
     {
-      "symbol": "SUNPHARMA",
+      "symbol": "IOC",
       "setups": [
         "orb"
       ],
-      "price": 1810.6,
+      "price": 142.96,
       "at": "9:40 AM",
       "bar_start": "09:35",
       "bar_index": 4,
-      "or_high": 1802.3,
-      "or_low": 1769.5,
-      "pct_over": 0.46
+      "or_high": 142.9,
+      "or_low": 141.24,
+      "pct_over": 0.04
     },
     {
-      "symbol": "BAJFINANCE",
+      "symbol": "KOTAKBANK",
       "setups": [
         "orb"
       ],
-      "price": 1043.75,
-      "at": "9:45 AM",
-      "bar_start": "09:40",
-      "bar_index": 5,
-      "or_high": 1041.35,
-      "or_low": 1021.0,
-      "pct_over": 0.23
+      "price": 520.65,
+      "at": "9:40 AM",
+      "bar_start": "09:35",
+      "bar_index": 4,
+      "or_high": 520.0,
+      "or_low": 517.1,
+      "pct_over": 0.13
     },
     {
-      "symbol": "INDUSINDBK",
+      "symbol": "SBIN",
       "setups": [
         "orb"
       ],
-      "price": 897.3,
-      "at": "9:45 AM",
-      "bar_start": "09:40",
-      "bar_index": 5,
-      "or_high": 896.75,
-      "or_low": 878.35,
-      "pct_over": 0.06
-    },
-    {
-      "symbol": "IRFC",
-      "setups": [
-        "orb"
-      ],
-      "price": 80.09,
-      "at": "9:45 AM",
-      "bar_start": "09:40",
-      "bar_index": 5,
-      "or_high": 80.05,
-      "or_low": 79.0,
-      "pct_over": 0.05
-    },
-    {
-      "symbol": "TITAN",
-      "setups": [
-        "orb"
-      ],
-      "price": 4821.3,
-      "at": "9:45 AM",
-      "bar_start": "09:40",
-      "bar_index": 5,
-      "or_high": 4814.2,
-      "or_low": 4750.4,
-      "pct_over": 0.15
-    },
-    {
-      "symbol": "AXISBANK",
-      "setups": [
-        "orb"
-      ],
-      "price": 1265.5,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 6,
-      "or_high": 1264.6,
-      "or_low": 1247.5,
-      "pct_over": 0.07
-    },
-    {
-      "symbol": "HCLTECH",
-      "setups": [
-        "orb"
-      ],
-      "price": 1446.8,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 6,
-      "or_high": 1437.4,
-      "or_low": 1428.1,
-      "pct_over": 0.65
-    },
-    {
-      "symbol": "JSWSTEEL",
-      "setups": [
-        "orb"
-      ],
-      "price": 1360.6,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 6,
-      "or_high": 1359.2,
-      "or_low": 1349.3,
-      "pct_over": 0.1
+      "price": 1080.4,
+      "at": "9:40 AM",
+      "bar_start": "09:35",
+      "bar_index": 4,
+      "or_high": 1079.2,
+      "or_low": 1071.0,
+      "pct_over": 0.11
     },
     {
       "symbol": "TCS",
       "setups": [
         "orb"
       ],
-      "price": 2508.0,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 6,
-      "or_high": 2499.9,
-      "or_low": 2476.0,
-      "pct_over": 0.32
+      "price": 2556.4,
+      "at": "9:45 AM",
+      "bar_start": "09:40",
+      "bar_index": 5,
+      "or_high": 2551.0,
+      "or_low": 2511.4,
+      "pct_over": 0.21
+    },
+    {
+      "symbol": "AXISBANK",
+      "setups": [
+        "orb"
+      ],
+      "price": 1440.3,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 9,
+      "or_high": 1439.8,
+      "or_low": 1426.1,
+      "pct_over": 0.03
     },
     {
       "symbol": "ICICIBANK",
       "setups": [
         "orb"
       ],
-      "price": 1464.7,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 7,
-      "or_high": 1461.7,
-      "or_low": 1446.3,
-      "pct_over": 0.21
+      "price": 1644.5,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 9,
+      "or_high": 1643.9,
+      "or_low": 1634.1,
+      "pct_over": 0.04
     },
     {
-      "symbol": "JIOFIN",
+      "symbol": "CIPLA",
       "setups": [
         "orb"
       ],
-      "price": 227.6,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 7,
-      "or_high": 226.54,
-      "or_low": 224.91,
-      "pct_over": 0.47
+      "price": 1516.7,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 11,
+      "or_high": 1515.6,
+      "or_low": 1507.1,
+      "pct_over": 0.07
     },
     {
-      "symbol": "M&M",
+      "symbol": "INDUSINDBK",
       "setups": [
         "orb"
       ],
-      "price": 3071.8,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 7,
-      "or_high": 3071.5,
-      "or_low": 2984.3,
-      "pct_over": 0.01
+      "price": 977.55,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 12,
+      "or_high": 977.3,
+      "or_low": 967.1,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "TECHM",
+      "setups": [
+        "orb"
+      ],
+      "price": 945.45,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 12,
+      "or_high": 943.65,
+      "or_low": 918.85,
+      "pct_over": 0.19
     },
     {
       "symbol": "WIPRO",
       "setups": [
         "orb"
       ],
-      "price": 198.42,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 7,
-      "or_high": 197.65,
-      "or_low": 195.83,
-      "pct_over": 0.39
+      "price": 189.03,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 12,
+      "or_high": 188.97,
+      "or_low": 183.98,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "HDFCBANK",
+      "setups": [
+        "orb"
+      ],
+      "price": 872.3,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 15,
+      "or_high": 872.25,
+      "or_low": 858.55,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "INFY",
+      "setups": [
+        "orb"
+      ],
+      "price": 1116.4,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 15,
+      "or_high": 1115.4,
+      "or_low": 1094.1,
+      "pct_over": 0.09
+    },
+    {
+      "symbol": "POWERGRID",
+      "setups": [
+        "orb"
+      ],
+      "price": 265.45,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 15,
+      "or_high": 264.75,
+      "or_low": 262.5,
+      "pct_over": 0.26
+    },
+    {
+      "symbol": "TATACONSUM",
+      "setups": [
+        "orb"
+      ],
+      "price": 1154.8,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 15,
+      "or_high": 1152.5,
+      "or_low": 1139.4,
+      "pct_over": 0.2
+    },
+    {
+      "symbol": "NTPC",
+      "setups": [
+        "orb"
+      ],
+      "price": 318.0,
+      "at": "10:40 AM",
+      "bar_start": "10:35",
+      "bar_index": 16,
+      "or_high": 317.85,
+      "or_low": 316.3,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "IRFC",
+      "setups": [
+        "orb"
+      ],
+      "price": 76.71,
+      "at": "11:15 AM",
+      "bar_start": "11:10",
+      "bar_index": 23,
+      "or_high": 76.69,
+      "or_low": 76.17,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "setups": [
+        "orb"
+      ],
+      "price": 2026.9,
+      "at": "11:40 AM",
+      "bar_start": "11:35",
+      "bar_index": 28,
+      "or_high": 2026.0,
+      "or_low": 2005.2,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "setups": [
+        "orb"
+      ],
+      "price": 2570.0,
+      "at": "11:45 AM",
+      "bar_start": "11:40",
+      "bar_index": 29,
+      "or_high": 2567.3,
+      "or_low": 2553.8,
+      "pct_over": 0.11
+    },
+    {
+      "symbol": "ITC",
+      "setups": [
+        "orb"
+      ],
+      "price": 297.3,
+      "at": "12:00 PM",
+      "bar_start": "11:55",
+      "bar_index": 32,
+      "or_high": 297.25,
+      "or_low": 294.8,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "setups": [
+        "orb"
+      ],
+      "price": 1081.5,
+      "at": "12:10 PM",
+      "bar_start": "12:05",
+      "bar_index": 34,
+      "or_high": 1080.4,
+      "or_low": 1047.3,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "TATAPOWER",
+      "setups": [
+        "orb"
+      ],
+      "price": 326.1,
+      "at": "12:10 PM",
+      "bar_start": "12:05",
+      "bar_index": 34,
+      "or_high": 325.4,
+      "or_low": 323.4,
+      "pct_over": 0.22
+    },
+    {
+      "symbol": "BPCL",
+      "setups": [
+        "orb"
+      ],
+      "price": 293.9,
+      "at": "12:25 PM",
+      "bar_start": "12:20",
+      "bar_index": 37,
+      "or_high": 293.35,
+      "or_low": 288.4,
+      "pct_over": 0.19
+    },
+    {
+      "symbol": "PNB",
+      "setups": [
+        "orb"
+      ],
+      "price": 144.97,
+      "at": "12:30 PM",
+      "bar_start": "12:25",
+      "bar_index": 38,
+      "or_high": 144.75,
+      "or_low": 143.1,
+      "pct_over": 0.15
+    },
+    {
+      "symbol": "LT",
+      "setups": [
+        "orb"
+      ],
+      "price": 4288.8,
+      "at": "12:40 PM",
+      "bar_start": "12:35",
+      "bar_index": 40,
+      "or_high": 4288.3,
+      "or_low": 4251.0,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "setups": [
+        "orb"
+      ],
+      "price": 2092.3,
+      "at": "2:15 PM",
+      "bar_start": "14:10",
+      "bar_index": 59,
+      "or_high": 2091.7,
+      "or_low": 2071.1,
+      "pct_over": 0.03
     }
   ]
 }

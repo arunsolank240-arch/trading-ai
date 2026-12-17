@@ -2,12 +2,21 @@
   "orders": [
     {
       "status": "placed",
-      "date": "2026-11-05",
+      "date": "2026-12-17",
       "kind": "entry",
-      "symbol": "BAJFINANCE",
+      "symbol": "BHARTIARTL",
       "side": "buy",
-      "qty": 9,
-      "max_loss": 197.92
+      "qty": 4,
+      "max_loss": 121.15
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-17",
+      "kind": "entry",
+      "symbol": "NTPC",
+      "side": "buy",
+      "qty": 31,
+      "max_loss": 77.08
     }
   ]
 }
