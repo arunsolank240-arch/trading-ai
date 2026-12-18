@@ -1,22 +1,22 @@
 {
   "created_by": "india-entry",
-  "symbol": "WIPRO",
+  "symbol": "VEDL",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 12,
-  "price": 189.03,
-  "level": 188.97,
+  "time": "2:20 PM",
+  "bar_start": "14:15",
+  "bar_index": 60,
+  "price": 229.58,
+  "level": 228.95,
   "interval": "5m",
   "opening_range": {
-    "high": 188.97,
-    "low": 183.98,
+    "high": 228.95,
+    "low": 227.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T09:12:49Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-18T09:05:38Z",
+  "reason": "the 14:15 bar closed above the range high"
 }

@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-17",
-  "now_ist": "2026-12-17 14:42",
+  "date": "2026-12-18",
+  "now_ist": "2026-12-18 14:35",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "TATAPOWER",
+      "symbol": "VEDL",
       "side": "buy",
       "kind": "entry",
-      "amount": "30 shares",
-      "value_inr": 9795.0,
-      "entry_ref": 326.5,
+      "amount": "43 shares",
+      "value_inr": 9849.15,
+      "entry_ref": 229.05,
       "entry_ref_from": "limit",
-      "stop": 323.4,
-      "target": 335.8,
-      "risk_per_share": 3.1,
-      "max_loss": 93.0,
+      "stop": 227.0,
+      "target": 235.2,
+      "risk_per_share": 2.05,
+      "max_loss": 88.15,
       "reward_risk": 3.0,
-      "fingerprint": "d9dae790e6eb6035",
+      "fingerprint": "636353cd41b0f7f8",
       "verdict": "BLOCK",
       "reasons": [
-        "daily loss: \u20b9198.23 already at risk today plus \u20b993 for this one = \u20b9291.23, over your \u20b9200 daily loss limit"
+        "daily loss: \u20b9156.52 already at risk today plus \u20b988.15 for this one = \u20b9244.67, over your \u20b9200 daily loss limit"
       ],
       "warnings": [],
       "info": [
-        "entry 326.50 (the limit price), stop 323.40, target 335.80: risk 3.10 a share",
-        "max loss \u20b993 (limit \u20b9200), reward:risk 3.00 (min 2)",
-        "today before this: 2 of 3 trades, \u20b9198.23 of \u20b9200 daily loss"
+        "entry 229.05 (the limit price), stop 227.00, target 235.20: risk 2.05 a share",
+        "max loss \u20b988.15 (limit \u20b9200), reward:risk 3.00 (min 2)",
+        "today before this: 1 of 3 trades, \u20b9156.52 of \u20b9200 daily loss"
       ]
     }
   ],
@@ -35,10 +35,10 @@
   "warnings": [],
   "cash_after": 10000.0,
   "today": {
-    "orders_placed": 2,
-    "entries_placed": 2,
-    "loss_at_risk": 198.23
+    "orders_placed": 1,
+    "entries_placed": 1,
+    "loss_at_risk": 156.52
   },
-  "checked_at": "2026-12-17T09:12:48Z",
+  "checked_at": "2026-12-18T09:05:39Z",
   "orders_file": "trader/orders.json"
 }

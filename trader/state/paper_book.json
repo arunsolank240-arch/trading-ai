@@ -1,64 +1,31 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "trades": [
     {
-      "symbol": "BHARTIARTL",
+      "symbol": "BAJFINANCE",
       "setup_name": "15m Opening Range Breakout (ORB)",
-      "setup_short": "15m ORB (>₹2026.0) | or-low/3R",
-      "or_high": 2026.0,
-      "or_low": 2005.2,
+      "setup_short": "15m ORB (>₹1085.5) | or-low/3R",
+      "or_high": 1085.5,
+      "or_low": 1069.3,
       "stop_rule": "or-low",
       "target_r": "3R",
       "entry_time": null,
-      "fill_time": "2:40 PM",
-      "cron_delay_min": 180,
-      "entry_bar_start": "11:35",
-      "last_checked_hhmm": "11:35",
-      "qty": 4,
-      "cost": 8133.4,
-      "signal_price": 2026.9,
-      "entry": 2033.35,
-      "initial_stop": 2005.2,
-      "stop": 2005.2,
-      "one_r_price": 2061.5,
-      "target": 2117.8,
-      "risk_per_share": 28.15,
-      "charges": 8.55,
-      "all_in_stop_loss": 121.15,
-      "rr_after_charges": 2.72,
-      "status": "OPEN",
-      "exit_price": null,
-      "exit_time": null,
-      "exit_reason": null,
-      "trailed_to_cost": false,
-      "gross_pnl": null,
-      "net_pnl": null
-    },
-    {
-      "symbol": "NTPC",
-      "setup_name": "15m Opening Range Breakout (ORB)",
-      "setup_short": "15m ORB (>₹317.9) | or-low/3R",
-      "or_high": 317.85,
-      "or_low": 316.3,
-      "stop_rule": "or-low",
-      "target_r": "3R",
-      "entry_time": null,
-      "fill_time": "2:40 PM",
-      "cron_delay_min": 240,
-      "entry_bar_start": "10:35",
-      "last_checked_hhmm": "10:35",
-      "qty": 31,
-      "cost": 9871.95,
-      "signal_price": 318.0,
-      "entry": 318.45,
-      "initial_stop": 316.3,
-      "stop": 316.3,
-      "one_r_price": 320.6,
-      "target": 324.9,
-      "risk_per_share": 2.15,
-      "charges": 10.43,
-      "all_in_stop_loss": 77.08,
-      "rr_after_charges": 2.46,
+      "fill_time": "2:35 PM",
+      "cron_delay_min": 265,
+      "entry_bar_start": "10:05",
+      "last_checked_hhmm": "10:05",
+      "qty": 9,
+      "cost": 9769.95,
+      "signal_price": 1085.8,
+      "entry": 1085.55,
+      "initial_stop": 1069.3,
+      "stop": 1069.3,
+      "one_r_price": 1101.8,
+      "target": 1134.3,
+      "risk_per_share": 16.25,
+      "charges": 10.27,
+      "all_in_stop_loss": 156.52,
+      "rr_after_charges": 2.74,
       "status": "OPEN",
       "exit_price": null,
       "exit_time": null,
@@ -71,133 +38,138 @@
   "skipped": [
     {
       "symbol": "ASIANPAINT",
-      "time": "14:42",
-      "reason": "ASIANPAINT: Cron 175m late: breakout failed back below OR High ₹2567.30 (now ₹2561.60)"
-    },
-    {
-      "symbol": "AXISBANK",
-      "time": "14:42",
-      "reason": "AXISBANK: Cron 275m late: breakout failed back below OR High ₹1439.80 (now ₹1431.10)"
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "time": "14:42",
-      "reason": "BAJFINANCE: Cron 150m late: breakout failed back below OR High ₹1080.40 (now ₹1079.30)"
+      "time": "14:35",
+      "reason": "ASIANPAINT: Cron 215m late: breakout failed back below OR High ₹2548.60 (now ₹2548.20)"
     },
     {
       "symbol": "BANKBARODA",
-      "time": "14:42",
-      "reason": "BANKBARODA: Cron 300m late: price ran away to ₹292.35 vs signal ₹289.85 (no chasing)"
+      "time": "14:35",
+      "reason": "BANKBARODA: Cron 210m late: price ran away to ₹297.15 vs signal ₹294.10 (no chasing)"
     },
     {
-      "symbol": "BHEL",
-      "time": "14:42",
-      "reason": "BHEL: daily loss cap would exceed ₹200.00 (used ₹121.15 + new ₹81.48)"
+      "symbol": "BEL",
+      "time": "14:35",
+      "reason": "BEL: or-mid/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹57.50 for this one = ₹214.02, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹57.50 for this one = ₹214.02, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹101.20 for this one = ₹257.72, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹101.20 for this one = ₹257.72, over your ₹200 daily loss limit)"
     },
     {
       "symbol": "BPCL",
-      "time": "14:42",
-      "reason": "BPCL: or-mid/2R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹118.80 for this one = ₹239.95, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹118.80 for this one = ₹239.95, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹187.55 for this one = ₹308.70, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹187.55 for this one = ₹308.70, over your ₹200 daily loss limit)"
+      "time": "14:35",
+      "reason": "BPCL: Cron 300m late: price ran away to ₹295.70 vs signal ₹294.60 (no chasing)"
+    },
+    {
+      "symbol": "CANBK",
+      "time": "14:35",
+      "reason": "CANBK: or-mid/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹189.80 for this one = ₹346.32, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹189.80 for this one = ₹346.32, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹191.40 for this one = ₹347.92, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹191.40 for this one = ₹347.92, over your ₹200 daily loss limit)"
     },
     {
       "symbol": "CIPLA",
-      "time": "14:42",
-      "reason": "CIPLA: Cron 265m late: price ran away to ₹1527.05 vs signal ₹1516.70 (no chasing)"
+      "time": "14:35",
+      "reason": "CIPLA: Cron 300m late: target move already happened at 12:05 PM (₹1546.00)"
     },
     {
       "symbol": "COALINDIA",
-      "time": "14:42",
-      "reason": "COALINDIA: daily loss cap would exceed ₹200.00 (used ₹121.15 + new ₹87.70)"
+      "time": "14:35",
+      "reason": "COALINDIA: Cron 235m late: price ran away to ₹389.90 vs signal ₹388.60 (no chasing)"
     },
     {
       "symbol": "HDFCBANK",
-      "time": "14:42",
-      "reason": "HDFCBANK: or-mid/2R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹108.90 for this one = ₹230.05, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹108.90 for this one = ₹230.05, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹184.25 for this one = ₹305.40, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹121.15 already at risk today plus ₹184.25 for this one = ₹305.40, over your ₹200 daily loss limit)"
+      "time": "14:35",
+      "reason": "HDFCBANK: Cron 180m late: price ran away to ₹881.20 vs signal ₹876.10 (no chasing)"
     },
     {
-      "symbol": "ICICIBANK",
-      "time": "14:42",
-      "reason": "ICICIBANK: Cron 275m late: price ran away to ₹1654.45 vs signal ₹1644.50 (no chasing)"
+      "symbol": "HINDALCO",
+      "time": "14:35",
+      "reason": "HINDALCO: Cron 285m late: price ran away to ₹938.50 vs signal ₹931.00 (no chasing)"
     },
     {
       "symbol": "INDUSINDBK",
-      "time": "14:42",
-      "reason": "INDUSINDBK: Cron 260m late: price ran away to ₹983.40 vs signal ₹977.55 (no chasing)"
+      "time": "14:35",
+      "reason": "INDUSINDBK: Cron 160m late: target move already happened at 2:05 PM (₹1004.50)"
     },
     {
       "symbol": "INFY",
-      "time": "14:42",
-      "reason": "INFY: Cron 245m late: breakout failed back below OR High ₹1115.40 (now ₹1101.00)"
+      "time": "14:35",
+      "reason": "INFY: Cron 295m late: breakout failed back below OR High ₹1103.50 (now ₹1103.20)"
     },
     {
       "symbol": "IOC",
-      "time": "14:42",
-      "reason": "IOC: Cron 300m late: breakout failed back below OR High ₹142.90 (now ₹142.87)"
+      "time": "14:35",
+      "reason": "IOC: Cron 285m late: target move already happened at 2:20 PM (₹145.13)"
     },
     {
-      "symbol": "IRFC",
-      "time": "14:42",
-      "reason": "IRFC: Cron 205m late: target move already happened at 1:30 PM (₹78.20)"
-    },
-    {
-      "symbol": "ITC",
-      "time": "14:42",
-      "reason": "ITC: Cron 160m late: target move already happened at 2:40 PM (₹303.85)"
+      "symbol": "JSWSTEEL",
+      "time": "14:35",
+      "reason": "JSWSTEEL: Cron 285m late: price already touched OR-Low ₹1312.80 at 10:25 AM"
     },
     {
       "symbol": "KOTAKBANK",
-      "time": "14:42",
-      "reason": "KOTAKBANK: Cron 300m late: price already touched OR-Low ₹517.10 at 11:25 AM"
+      "time": "14:35",
+      "reason": "KOTAKBANK: Cron 270m late: price ran away to ₹525.05 vs signal ₹520.75 (no chasing)"
     },
     {
       "symbol": "LT",
-      "time": "14:42",
-      "reason": "LT: daily loss cap would exceed ₹200.00 (used ₹121.15 + new ₹83.75)"
+      "time": "14:35",
+      "reason": "LT: or-mid/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹75.60 for this one = ₹232.12, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹75.60 for this one = ₹232.12, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹115.10 for this one = ₹271.62, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹115.10 for this one = ₹271.62, over your ₹200 daily loss limit)"
+    },
+    {
+      "symbol": "NTPC",
+      "time": "14:35",
+      "reason": "NTPC: Cron 285m late: price already touched OR-Low ₹318.15 at 10:40 AM"
+    },
+    {
+      "symbol": "ONGC",
+      "time": "14:35",
+      "reason": "ONGC: Cron 285m late: target move already happened at 11:05 AM (₹217.71)"
     },
     {
       "symbol": "PNB",
-      "time": "14:42",
-      "reason": "PNB: Cron 130m late: breakout failed back below OR High ₹144.75 (now ₹144.45)"
+      "time": "14:35",
+      "reason": "PNB: Cron 215m late: target move already happened at 11:25 AM (₹148.41)"
     },
     {
       "symbol": "POWERGRID",
-      "time": "14:42",
-      "reason": "POWERGRID: or-mid/2R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹116.55 for this one = ₹314.78, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹116.55 for this one = ₹314.78, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹157.25 for this one = ₹355.48, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹157.25 for this one = ₹355.48, over your ₹200 daily loss limit)"
+      "time": "14:35",
+      "reason": "POWERGRID: Cron 285m late: price ran away to ₹268.45 vs signal ₹267.40 (no chasing)"
+    },
+    {
+      "symbol": "RELIANCE",
+      "time": "14:35",
+      "reason": "RELIANCE: Cron 250m late: price ran away to ₹1255.05 vs signal ₹1249.60 (no chasing)"
     },
     {
       "symbol": "SBIN",
-      "time": "14:42",
-      "reason": "SBIN: Cron 300m late: price ran away to ₹1086.55 vs signal ₹1080.40 (no chasing)"
+      "time": "14:35",
+      "reason": "SBIN: Cron 210m late: price ran away to ₹1101.75 vs signal ₹1092.00 (no chasing)"
     },
     {
       "symbol": "SUNPHARMA",
-      "time": "14:42",
-      "reason": "SUNPHARMA: Cron 25m late: breakout failed back below OR High ₹2091.70 (now ₹2088.00)"
+      "time": "14:35",
+      "reason": "SUNPHARMA: Cron 295m late: target move already happened at 10:35 AM (₹2124.70)"
     },
     {
       "symbol": "TATACONSUM",
-      "time": "14:42",
-      "reason": "TATACONSUM: Cron 245m late: breakout failed back below OR High ₹1152.50 (now ₹1149.30)"
-    },
-    {
-      "symbol": "TATAPOWER",
-      "time": "14:42",
-      "reason": "TATAPOWER: or-mid/2R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹63 for this one = ₹261.23, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹63 for this one = ₹261.23, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹93 for this one = ₹291.23, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹198.23 already at risk today plus ₹93 for this one = ₹291.23, over your ₹200 daily loss limit)"
+      "time": "14:35",
+      "reason": "TATACONSUM: Cron 210m late: price ran away to ₹1167.55 vs signal ₹1152.10 (no chasing)"
     },
     {
       "symbol": "TCS",
-      "time": "14:42",
-      "reason": "TCS: Cron 295m late: price already touched OR-Low ₹2511.40 at 1:35 PM"
+      "time": "14:35",
+      "reason": "TCS: or-mid/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹61.95 for this one = ₹218.47, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹61.95 for this one = ₹218.47, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹111.75 for this one = ₹268.27, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹111.75 for this one = ₹268.27, over your ₹200 daily loss limit)"
     },
     {
       "symbol": "TECHM",
-      "time": "14:42",
-      "reason": "TECHM: Cron 260m late: breakout failed back below OR High ₹943.65 (now ₹940.15)"
+      "time": "14:35",
+      "reason": "TECHM: Cron 255m late: breakout failed back below OR High ₹946.95 (now ₹946.05)"
     },
     {
-      "symbol": "WIPRO",
-      "time": "14:42",
-      "reason": "WIPRO: Cron 260m late: breakout failed back below OR High ₹188.97 (now ₹188.07)"
+      "symbol": "TITAN",
+      "time": "14:35",
+      "reason": "TITAN: Cron 230m late: breakout failed back below OR High ₹4704.40 (now ₹4691.60)"
+    },
+    {
+      "symbol": "VEDL",
+      "time": "14:35",
+      "reason": "VEDL: or-mid/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹47.30 for this one = ₹203.82, over your ₹200 daily loss limit) | or-mid/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹47.30 for this one = ₹203.82, over your ₹200 daily loss limit) | or-low/2R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹88.15 for this one = ₹244.67, over your ₹200 daily loss limit) | or-low/3R: india-risk BLOCK (daily loss: ₹156.52 already at risk today plus ₹88.15 for this one = ₹244.67, over your ₹200 daily loss limit)"
     }
   ],
   "eod_sent": false
