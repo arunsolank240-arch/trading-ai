@@ -1,13 +1,3 @@
 {
-  "orders": [
-    {
-      "status": "placed",
-      "date": "2026-12-18",
-      "kind": "entry",
-      "symbol": "BAJFINANCE",
-      "side": "buy",
-      "qty": 9,
-      "max_loss": 156.52
-    }
-  ]
+  "orders": []
 }
